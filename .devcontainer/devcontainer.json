@@ -1,0 +1,14 @@
+{
+  "name": "Two-arm parallel AME over time",
+  "build": { "dockerfile": "Dockerfile", "context": ".." },
+  "remoteUser": "ubuntu",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "openai.chatgpt",
+        "quarto.quarto",
+        "ms-vscode.live-server"
+      ]
+    }
+  }
+}
